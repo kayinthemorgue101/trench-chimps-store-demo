@@ -1,3 +1,5 @@
+> **Unofficial concept redesign** of the [Trench Chimps merch store](https://store.trenchchimps.com/) by Kayy ([@kayinthemorgue](https://x.com/kayinthemorgue)). This is not the official store; checkout goes to the real Shopify store.
+
 # Trench Chimps Store — Design Demo
 
 A static storefront demo for [Trench Chimps](https://trenchchimps.com/) merch. It is **not** the official store and it does not take payment.
